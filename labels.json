@@ -1,0 +1,127 @@
+[
+  {
+    "name": "good first issue",
+    "color": "7057ff",
+    "description": "Safe starter task for newcomers and OpenTrail graduates"
+  },
+  {
+    "name": "easy",
+    "color": "0e8a16",
+    "description": "Small isolated module, case study, doc, or test"
+  },
+  {
+    "name": "medium",
+    "color": "fbca04",
+    "description": "Full concept lab, simulation component, canvas feature, or grader"
+  },
+  {
+    "name": "hard",
+    "color": "d93f0b",
+    "description": "Simulation engine core, SVG/React Flow bridge, or TS/Docker migration"
+  },
+  {
+    "name": "feature",
+    "color": "a2eeef",
+    "description": "New simulator, lab, canvas, or export capability"
+  },
+  {
+    "name": "bug",
+    "color": "d73a4a",
+    "description": "Broken behavior, regression, or bug-hunt bounty"
+  },
+  {
+    "name": "docs",
+    "color": "0075ca",
+    "description": "Documentation, guides, tutorials, or translations"
+  },
+  {
+    "name": "ui",
+    "color": "c2e0c6",
+    "description": "UI components, themes, layout, animations, or responsive fixes"
+  },
+  {
+    "name": "a11y",
+    "color": "5319e7",
+    "description": "Accessibility, keyboard navigation, ARIA, contrast"
+  },
+  {
+    "name": "test",
+    "color": "bfd4f2",
+    "description": "Unit tests, determinism checks, schema validator, or Playwright E2E"
+  },
+  {
+    "name": "content",
+    "color": "c5def5",
+    "description": "Case studies, trade-off cards, or lab write-ups"
+  },
+  {
+    "name": "refactor",
+    "color": "e99695",
+    "description": "Code cleanup or leaves-first TypeScript migration"
+  },
+  {
+    "name": "infra",
+    "color": "d4c5f9",
+    "description": "CI/CD, GitHub bots, Docker, GHCR, or Lighthouse"
+  },
+  {
+    "name": "area:engine",
+    "color": "ededed",
+    "description": "src/sim/ discrete-event engine, components, metrics, failures, grader"
+  },
+  {
+    "name": "area:ui",
+    "color": "ededed",
+    "description": "src/canvas/, src/ui/, src/labs/ views, and styles/"
+  },
+  {
+    "name": "area:content",
+    "color": "ededed",
+    "description": "cases/, data/, tradeoffs, and lab explanations"
+  },
+  {
+    "name": "area:docs",
+    "color": "ededed",
+    "description": "README, CONTRIBUTING, docs/, and translations"
+  },
+  {
+    "name": "area:ci",
+    "color": "ededed",
+    "description": ".github/workflows/, scripts/, and Docker"
+  },
+  {
+    "name": "needs-triage",
+    "color": "fef2c0",
+    "description": "Newly opened; awaiting difficulty, points, and area labels"
+  },
+  {
+    "name": "ready",
+    "color": "1d76db",
+    "description": "Triaged and unblocked; available to claim via /claim"
+  },
+  {
+    "name": "claimed",
+    "color": "e99695",
+    "description": "Assigned to a contributor (5-day inactivity timeout)"
+  },
+  { "name": "in-review", "color": "fbca04", "description": "Pull request open and passing CI" },
+  {
+    "name": "blocked",
+    "color": "b60205",
+    "description": "Held until prerequisite dependency or phase begins"
+  },
+  { "name": "pts:1", "color": "006b75", "description": "1 SWoC point on merge" },
+  { "name": "pts:2", "color": "006b75", "description": "2 SWoC points on merge" },
+  { "name": "pts:3", "color": "006b75", "description": "3 SWoC points on merge" },
+  { "name": "pts:5", "color": "006b75", "description": "5 SWoC points on merge" },
+  { "name": "pts:8", "color": "006b75", "description": "8 SWoC points on merge" },
+  {
+    "name": "future-scope",
+    "color": "5319e7",
+    "description": "Post-v1.0 roadmap item from ROADMAP.md"
+  },
+  { "name": "v1.1", "color": "c5def5", "description": "Post-program v1.1 horizon" },
+  { "name": "v2", "color": "c5def5", "description": "Post-program v2 horizon" },
+  { "name": "v3", "color": "c5def5", "description": "Post-program v3 horizon" },
+  { "name": "ongoing", "color": "c5def5", "description": "Ongoing community expansion track" }
+]

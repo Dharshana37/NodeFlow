@@ -1,0 +1,35 @@
+name: Feature Request
+description: Propose a simulation component, concept lab, canvas feature, or export option.
+title: "[Feature] "
+labels: ["feature", "needs-triage"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - area:engine
+        - area:ui
+        - area:content
+        - area:docs
+        - area:ci
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Learning Gap
+      description: What concept or workflow is missing?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the module, behavior, or UI.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered

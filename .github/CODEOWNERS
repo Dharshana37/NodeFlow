@@ -1,0 +1,12 @@
+# NodeFlow Area Ownership (CODEOWNERS)
+# Uncomment and replace team handles once GitHub org teams are created in MeridionLabs.
+#
+# *                    @MeridionLabs/admins
+# /src/sim/            @MeridionLabs/mentors
+# /src/labs/           @MeridionLabs/reviewers
+# /src/canvas/         @MeridionLabs/reviewers
+# /src/ui/             @MeridionLabs/reviewers
+# /cases/              @MeridionLabs/reviewers
+# /calculators/        @MeridionLabs/reviewers
+# /docs/               @MeridionLabs/reviewers
+# /.github/            @MeridionLabs/admins

@@ -1,0 +1,35 @@
+name: Content Addition
+description: Propose a system design case study, trade-off card, or lab explanation.
+title: "[Content] "
+labels: ["content", "needs-triage"]
+body:
+  - type: dropdown
+    id: content-type
+    attributes:
+      label: Content Type
+      options:
+        - Case study (cases/*.json)
+        - Trade-off card
+        - Concept lab explanation
+        - Glossary term
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Content Title
+      placeholder: "e.g. Design a URL Shortener"
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Reference Sources
+      description: List any engineering blogs, papers, or documentation you will credit.
+  - type: checkboxes
+    id: originality
+    attributes:
+      label: Originality Confirmation
+      options:
+        - label: I will write all explanations in my own words and never copy problem statements or articles verbatim.
+          required: true

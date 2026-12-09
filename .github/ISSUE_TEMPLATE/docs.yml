@@ -1,0 +1,18 @@
+name: Documentation Improvement
+description: Suggest an improvement to README, guides, architecture docs, or translations.
+title: "[Docs] "
+labels: ["docs", "needs-triage"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page or File
+      placeholder: "e.g. docs/how-to-contribute-a-module.md"
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: What to Improve
+    validations:
+      required: true

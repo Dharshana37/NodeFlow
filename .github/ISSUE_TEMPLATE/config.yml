@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Stuck? Ask a question"
+    url: https://github.com/MeridionLabs/NodeFlow/discussions
+    about: Ask questions about local setup, system design concepts, or how to contribute in GitHub Discussions.
