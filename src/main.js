@@ -1,4 +1,3 @@
-
 async function init() {
   const app = document.getElementById("app");
   if (!app) {
@@ -29,10 +28,10 @@ async function init() {
     const categories = [...new Set(items.map((item) => item.category))];
 
     for (const category of categories) {
-    const option = document.createElement("option");
-    option.value = category;
-    option.textContent = category;
-    categoryFilter.appendChild(option);
+      const option = document.createElement("option");
+      option.value = category;
+      option.textContent = category;
+      categoryFilter.appendChild(option);
     }
     search.type = "search";
     search.className = "catalog-search";
@@ -56,36 +55,35 @@ async function init() {
         const li = document.createElement("li");
         li.className = "catalog-item";
 
-      const title = document.createElement("h3");
-      title.textContent = item.title;
+        const title = document.createElement("h3");
+        title.textContent = item.title;
 
-      const status = document.createElement("span");
-      status.className = "catalog-status";
-      status.textContent = item.status;
+        const status = document.createElement("span");
+        status.className = "catalog-status";
+        status.textContent = item.status;
 
-      li.append(title, status);
-      list.appendChild(li);
-    }
+        li.append(title, status);
+        list.appendChild(li);
+      }
     }
 
     function applyFilters() {
-    const query = search.value.trim().toLowerCase();
-    const selectedCategory = categoryFilter.value;
+      const query = search.value.trim().toLowerCase();
+      const selectedCategory = categoryFilter.value;
 
-    const filteredItems = items.filter((item) => {
-    const matchesSearch = item.title.toLowerCase().includes(query);
+      const filteredItems = items.filter((item) => {
+        const matchesSearch = item.title.toLowerCase().includes(query);
 
-    const matchesCategory =
-      selectedCategory === "" || item.category === selectedCategory;
+        const matchesCategory = selectedCategory === "" || item.category === selectedCategory;
 
-    return matchesSearch && matchesCategory;
-  });
+        return matchesSearch && matchesCategory;
+      });
 
-  renderCatalog(filteredItems);
-}
+      renderCatalog(filteredItems);
+    }
 
-search.addEventListener("input", applyFilters);
-categoryFilter.addEventListener("change", applyFilters);
+    search.addEventListener("input", applyFilters);
+    categoryFilter.addEventListener("change", applyFilters);
 
     renderCatalog(items);
 
