@@ -66,7 +66,6 @@ Browse open issues labeled **`ready`**:
 - **Program & Difficulty (SWoC27):** `SWoC27`, `Easy`, `Medium`, `Hard` (plus `good first issue` for safe starter tasks)
 - **Type:** `feature`, `bug`, `docs`, `ui`, `a11y`, `test`, `content`, `refactor`, `infra`
 - **Area:** `area:engine`, `area:ui`, `area:content`, `area:docs`, `area:ci`
-- **Points:** `pts:1`, `pts:2`, `pts:3`, `pts:5`, `pts:8`
 
 > **SWoC'27 Scoring Rule:** Every merged PR requires the `SWoC27` label and one difficulty label (`Easy`, `Medium`, or `Hard`).
 

@@ -115,11 +115,6 @@
     "color": "b60205",
     "description": "Held until prerequisite dependency or phase begins"
   },
-  { "name": "pts:1", "color": "006b75", "description": "1 SWoC point on merge" },
-  { "name": "pts:2", "color": "006b75", "description": "2 SWoC points on merge" },
-  { "name": "pts:3", "color": "006b75", "description": "3 SWoC points on merge" },
-  { "name": "pts:5", "color": "006b75", "description": "5 SWoC points on merge" },
-  { "name": "pts:8", "color": "006b75", "description": "8 SWoC points on merge" },
   {
     "name": "future-scope",
     "color": "5319e7",
