@@ -5,19 +5,24 @@
     "description": "Safe starter task for newcomers and OpenTrail graduates"
   },
   {
-    "name": "easy",
+    "name": "SWoC27",
+    "color": "0052cc",
+    "description": "Social Winter of Code 2027 — required on every merged PR"
+  },
+  {
+    "name": "Easy",
     "color": "0e8a16",
-    "description": "Small isolated module, case study, doc, or test"
+    "description": "SWoC27 Easy difficulty: small isolated module, case study, doc, or test"
   },
   {
-    "name": "medium",
+    "name": "Medium",
     "color": "fbca04",
-    "description": "Full concept lab, simulation component, canvas feature, or grader"
+    "description": "SWoC27 Medium difficulty: full concept lab, simulation component, canvas feature, or grader"
   },
   {
-    "name": "hard",
+    "name": "Hard",
     "color": "d93f0b",
-    "description": "Simulation engine core, SVG/React Flow bridge, or TS/Docker migration"
+    "description": "SWoC27 Hard difficulty: simulation engine core, canvas bridge, or TS/Docker migration"
   },
   {
     "name": "feature",

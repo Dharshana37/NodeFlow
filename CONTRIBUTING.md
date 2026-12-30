@@ -63,10 +63,12 @@ Then open the local URL printed in your terminal (or use any static server such 
 
 Browse open issues labeled **`ready`**:
 
-- **Difficulty:** `good first issue`, `easy`, `medium`, `hard`
+- **Program & Difficulty (SWoC27):** `SWoC27`, `Easy`, `Medium`, `Hard` (plus `good first issue` for safe starter tasks)
 - **Type:** `feature`, `bug`, `docs`, `ui`, `a11y`, `test`, `content`, `refactor`, `infra`
 - **Area:** `area:engine`, `area:ui`, `area:content`, `area:docs`, `area:ci`
 - **Points:** `pts:1`, `pts:2`, `pts:3`, `pts:5`, `pts:8`
+
+> **SWoC'27 Scoring Rule:** Every merged PR requires the `SWoC27` label and one difficulty label (`Easy`, `Medium`, or `Hard`).
 
 To claim an issue:
 
@@ -137,6 +139,7 @@ For UI or visual changes, also verify manually in light and dark mode on desktop
 ## 11. Review Process & Response Time
 
 - All PRs must pass CI (`lint`, `format`, `test`), link an issue, and stay focused on that single issue.
+- Maintainers verify that every merged PR carries `SWoC27` and one difficulty label (`Easy`, `Medium`, or `Hard`).
 - Maintainers and area reviewers aim for a **first review response within 24 hours**.
 - After **3 merged PRs**, you become eligible for **Reviewer** rights on `good first issue` PRs. After **10 merged PRs**, you are eligible for **Mentor** co-ownership.
 
