@@ -1,4 +1,3 @@
-
 const DEFAULT_SERVERS = [
   { id: "server-1", name: "Server 1", weight: 3 },
   { id: "server-2", name: "Server 2", weight: 2 },
@@ -26,11 +25,7 @@ export function createLabModel(params = {}) {
     throw new Error("Every server must have a unique, non-empty id.");
   }
 
-  if (
-    servers.some(
-      (server) => !Number.isInteger(server.weight) || server.weight < 1
-    )
-  ) {
+  if (servers.some((server) => !Number.isInteger(server.weight) || server.weight < 1)) {
     throw new Error("Server weights must be positive integers.");
   }
 
@@ -49,22 +44,15 @@ export function createLabModel(params = {}) {
       selectedServer = servers[roundRobinIndex % servers.length];
       roundRobinIndex++;
     } else if (algorithm === "least-connections") {
-      const minimum = Math.min(
-        ...servers.map((server) => server.activeConnections)
-      );
+      const minimum = Math.min(...servers.map((server) => server.activeConnections));
 
-      const candidates = servers.filter(
-        (server) => server.activeConnections === minimum
-      );
+      const candidates = servers.filter((server) => server.activeConnections === minimum);
 
-      selectedServer =
-        candidates[leastConnectionsIndex % candidates.length];
+      selectedServer = candidates[leastConnectionsIndex % candidates.length];
 
       leastConnectionsIndex++;
     } else if (algorithm === "weighted-round-robin") {
-      const schedule = servers.flatMap((server) =>
-        Array(server.weight).fill(server)
-      );
+      const schedule = servers.flatMap((server) => Array(server.weight).fill(server));
 
       selectedServer = schedule[weightedIndex % schedule.length];
       weightedIndex++;
@@ -93,9 +81,7 @@ export function createLabModel(params = {}) {
       return false;
     }
 
-    const server = servers.find(
-      (item) => item.id === request.serverId
-    );
+    const server = servers.find((item) => item.id === request.serverId);
 
     server.activeConnections--;
     pendingRequests.delete(requestId);
@@ -112,9 +98,7 @@ export function createLabModel(params = {}) {
         trafficPercentage:
           totalRequests === 0
             ? 0
-            : Number(
-                ((server.requestsHandled / totalRequests) * 100).toFixed(1)
-              )
+            : Number(((server.requestsHandled / totalRequests) * 100).toFixed(1))
       }))
     };
   }
